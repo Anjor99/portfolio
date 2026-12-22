@@ -1,15 +1,15 @@
 // Portfolio content is data-driven. Add or edit entries here; the UI renders them automatically.
 export const projects = [
   {
-    number: '01', icon: 'portfolio', title: 'Portfolios',
-    category: 'Web development . UI/UX . Responsive design',
-    description: 'Delivered three live, responsive portfolio websites end to end, including deployment on Vercel. Built Google Drive-backed content updates and integrated Google location/reviews, service information, and WhatsApp contact workflows where required.',
-    stack: ['React', 'Vercel', 'Google Drive', 'Responsive UI'],
+    number: '01', icon: 'terminal', title: 'LinuxOps — Linux Incident Investigation LLM',
+    category: 'LLM Fine-Tuning · Agentic AI · Linux',
+    description: 'Fine-tuned Qwen3-4B-Base using Supervised Fine-Tuning (SFT) and LoRA with Hugging Face PEFT. Created a synthetic Linux incident-investigation dataset, published on Kaggle, with the trained adapter on Hugging Face. Designed for evidence-grounded root-cause analysis, uncertainty handling, and safe remediation recommendations.',
+    stack: ['Python', 'Qwen3-4B', 'LoRA', 'SFT', 'Hugging Face PEFT', 'Adaption Labs'],
     actions: [
-      { type: 'link', label: 'Photographer portfolio', href: 'https://jui-portfolio.vercel.app/', external: true },
-      { type: 'link', label: 'Clinical Therapist portfolio', href: 'https://vidya-bansode.vercel.app/', external: true },
-      { type: 'link', label: 'Actor portfolio', href: 'https://samruddhi-rane.vercel.app/', external: true },
-      { type: 'chat', label: 'Ask AI about project', prompt: 'Describe Anjor’s verified work on his portfolio websites, including deployment and integrations.' },
+      { type: 'link', label: 'Dataset', href: 'https://www.kaggle.com/datasets/anjorrane/linuxops-incident-investigation-dataset', external: true },
+      { type: 'link', label: 'Fine-tuned model', href: 'https://huggingface.co/Anjor99/linuxops-qwen3-4b-lora', external: true },
+      { type: 'link', label: 'GitHub', href: 'https://github.com/Anjor99/LinuxOps', external: true },
+      { type: 'chat', label: 'Ask AI about project', prompt: 'Explain Anjor’s LinuxOps project, including Qwen3-4B fine-tuning, SFT, LoRA, dataset creation, and its incident-investigation objectives. Do not invent evaluation results.' },
     ],
   },
   {
